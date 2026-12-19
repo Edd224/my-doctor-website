@@ -15,7 +15,7 @@ const Home: React.FC = () => {
           <>
             <div className="flex justify-center space-x-2">
               <Warning size={32} className='animate-pulse' />
-              <p className="bg-gradient-to-r from-red-700 p-2 rounded-10 font-semibold flex-col">Neprítomnosť lekára v ambulancii : <span className='flex px-2'> 16.11. až 1.12. 2026<br/>28.12. 2026 až 6.1. 2027<br/></span></p>
+              <p className="bg-gradient-to-r from-red-700 p-2 rounded-10 font-semibold flex-col">Neprítomnosť lekára v ambulancii : <span className='flex px-2'>28.12. 2026 až 6.1. 2027</span></p>
             </div>
           </>
       
